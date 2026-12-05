@@ -16,9 +16,9 @@ jobs:
   jobName:
     runs-on: ubuntu-26.04
     steps:
-    - uses: actions/checkout@v5
+    - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
     - name: Set up Python 3.9
-      uses: actions/setup-python@v3
+      uses: actions/setup-python@3542bca2639a428e1796aaa6a2ffef0c0f575566 # v3
       with:
         python-version: "3.9"
     - name: Install dependencies
